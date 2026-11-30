@@ -4,7 +4,7 @@ Disciplinas da grade integral do catálogo de 2025, organizadas por semestre. Me
 
 ## Disciplinas selecionadas para projetos
 
-A grade registra o conteúdo de todas as disciplinas. Para o portfólio, vou publicar projetos apenas das matérias selecionadas abaixo, conforme concluir os trabalhos. Esses projetos mostram como aplico programação, modelagem, projeto de circuitos e análise de resultados a problemas de engenharia. Em Cálculo Numérico, por exemplo, simulei a condução de calor em uma barra e comparei as previsões do modelo com dados medidos.
+A grade registra o conteúdo de todas as disciplinas. Para o portfólio, vou publicar projetos apenas das matérias selecionadas abaixo, conforme concluir os trabalhos. Esses projetos mostram como aplico programação, modelagem, projeto de circuitos e análise de resultados a problemas de engenharia.
 
 ### Programação e computação digital
 
@@ -16,7 +16,6 @@ A grade registra o conteúdo de todas as disciplinas. Para o portfólio, vou pub
 ### Métodos numéricos, probabilidade e otimização
 
 - `MS211` · Cálculo Numérico
-- `ME323` · Introdução aos Modelos Probabilísticos
 - `EA044` · Planejamento e Análise de Sistemas de Produção
 
 ### Sinais, sistemas e comunicações
@@ -36,19 +35,11 @@ A grade registra o conteúdo de todas as disciplinas. Para o portfólio, vou pub
 
 ### Circuitos e eletrônica
 
-- `EA513` · Circuitos Elétricos
-- `EA611` · Circuitos II
 - `EE103` · Laboratório de Engenharia Elétrica I
 - `EE533` · Eletrônica Básica I
 - `EE534` · Laboratório de Eletrônica Aplicada
 - `EE642` · Eletrônica II
 - `EE641` · Laboratório de Eletrônica Básica II
-
-### Métodos matemáticos e eletromagnetismo
-
-- `EE400` · Métodos da Engenharia Elétrica
-- `EE523` · Introdução à Teoria Eletromagnética
-- `EE541` · Teoria Eletromagnética
 
 ### Máquinas, potência e instalações elétricas
 
