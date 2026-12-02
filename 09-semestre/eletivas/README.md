@@ -1,3 +1,3 @@
 # Eletivas
 
-- EX028 · Oficinas STEM e Aprendizagem Baseada em Projetos
+- `EX028` · Oficinas STEM e Aprendizagem Baseada em Projetos
