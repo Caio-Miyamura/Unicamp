@@ -12,12 +12,12 @@ A EX028 aproxima a universidade de estudantes do Ensino Fundamental II e Médio 
 
 | Item | 
 |---|
-| Repositório do projeto |
 | Fotos e registros |
 | Materiais e componentes | 
 | Softwares, bibliotecas e ferramentas |
 | Códigos-fonte e firmware |
 | Esquemas, montagem e configuração |
+| Material de apoio (Slides) |
 
 ### Preparação
 
