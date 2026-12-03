@@ -53,6 +53,7 @@ A grade registra o conteúdo de todas as disciplinas. Para o portfólio, vou pub
 
 - `EA018` · Trabalho de Fim de Curso I
 - `EA019` · Trabalho de Fim de Curso II
+- Disciplinas Eletivas
 
 ## Grade por semestre
 
