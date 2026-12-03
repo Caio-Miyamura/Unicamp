@@ -1,7 +1,3 @@
-# Projeto final de EA772 · Circuitos Lógicos
-
-O projeto reúne três circuitos digitais desenvolvidos no Logisim: uma memória ROM, uma unidade lógica e aritmética (ULA) e um contador de 4 bits com carga síncrona. O arquivo `relatorio.pdf` apresenta o desenvolvimento teórico e os diagramas de cada circuito.
-
 ## Como abrir os circuitos
 
 1. Na página principal do repositório no GitHub, clique em **Code → Download ZIP**.
