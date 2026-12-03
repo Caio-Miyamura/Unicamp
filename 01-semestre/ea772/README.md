@@ -13,3 +13,7 @@
 - Síntese com portas lógicas e minimização por mapas de Karnaugh e pelo método de Quine–McCluskey
 - Memória e máquinas de estados em circuitos sequenciais
 - Portas CMOS, atraso de propagação e margem de ruído
+
+## Projeto final da disciplina
+
+A pasta `projeto-final/` reúne o relatório em PDF e os arquivos do Logisim desenvolvidos para o projeto final de EA772. O relatório apresenta os três circuitos do projeto: uma memória ROM, uma unidade lógica e aritmética (ULA) e um contador de 4 bits com carga síncrona.
