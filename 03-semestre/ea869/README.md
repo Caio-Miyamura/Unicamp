@@ -13,3 +13,7 @@ Programação em assembly, ciclo de instrução, pipeline e interrupções.
 - Busca, decodificação e execução de instruções e organização em pipeline
 - Assembly, subrotinas e tratamento de interrupções
 - Montagem, ligação e carregamento de programas
+
+## Projetos de aplicação
+
+A pasta `projeto final` apresenta projeto desenvolvido ao final da disciplina e reúne os arquivos da implementação e o relatório que descreve seu funcionamento.
