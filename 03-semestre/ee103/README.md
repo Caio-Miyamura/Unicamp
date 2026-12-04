@@ -16,4 +16,4 @@ Práticas de laboratório que integram os conteúdos dos três primeiros semestr
 
 ## Projetos de aplicação
 
-A pasta relatorios apresenta os relatórios das atividades práticas da disciplina, com a descrição dos procedimentos adotados e a análise dos resultados obtidos.
+A pasta `relatorios` apresenta os relatórios das atividades práticas da disciplina, com a descrição dos procedimentos adotados e a análise dos resultados obtidos.
