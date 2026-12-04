@@ -25,27 +25,27 @@ f(N,K) = f(N-1,K) + f(N-1,K-1)    se 1 < K < N
 
 O arquivo `fluxograma.mmd` contém a versão Mermaid do fluxo. O diagrama também está incorporado abaixo e pode ser exibido pelo GitHub:
 
-```mermaid
+
 flowchart TD
-    A([Início]) --> B[Inicializar SP em 0x08FF]
-    B --> C[Carregar N e K]
-    C --> D[Empilhar N e K]
-    D --> E[Chamar combina]
-    E --> F[Recuperar parâmetros da pilha]
-    F --> G{K = 1?}
-    G -- Sim --> H[Resultado = N]
-    G -- Não --> I{K = N?}
-    I -- Sim --> J[Resultado = 1]
-    I -- Não --> K[Calcular f(N-1,K)]
-    K --> L[Calcular f(N-1,K-1)]
-    L --> M[Somar os resultados]
-    H --> N[Devolver resultado pela pilha]
+    A([Início]) --> B["Inicializar SP em 0x08FF"]
+    B --> C["Carregar N e K"]
+    C --> D["Empilhar N e K"]
+    D --> E["Chamar combina"]
+    E --> F["Recuperar parâmetros da pilha"]
+    F --> G{"K = 1?"}
+    G -- Sim --> H["Resultado = N"]
+    G -- Não --> I{"K = N?"}
+    I -- Sim --> J["Resultado = 1"]
+    I -- Não --> K["Calcular f(N-1,K)"]
+    K --> L["Calcular f(N-1,K-1)"]
+    L --> M["Somar os resultados"]
+    H --> N["Devolver resultado pela pilha"]
     J --> N
     M --> N
-    N --> O[Retornar da subrotina]
-    O --> P[Programa principal retira resultado em r16]
+    N --> O["Retornar da subrotina"]
+    O --> P["Programa principal retira resultado em r16"]
     P --> Q([Fim])
-```
+
 
 ## Relatório
 
