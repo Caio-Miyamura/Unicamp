@@ -1,19 +1,18 @@
 flowchart TD
-    A([Início]) --> B[Inicializar SP em 0x08FF]
-    B --> C[Carregar N e K]
-    C --> D[Empilhar N e K]
-    D --> E[Chamar combina]
-    E --> F[Recuperar parâmetros da pilha]
-    F --> G{K = 1?}
-    G -- Sim --> H[Resultado = N]
-    G -- Não --> I{K = N?}
-    I -- Sim --> J[Resultado = 1]
-    I -- Não --> K[Calcular f(N-1,K)]
-    K --> L[Calcular f(N-1,K-1)]
-    L --> M[Somar os resultados]
-    H --> N[Devolver resultado pela pilha]
-    J --> N
+    A([Inicio]) --> B[Inicializar pilha]
+    B --> C[Empilhar N e K]
+    C --> D[Chamar combina]
+    D --> E{K igual a 1?}
+    E -- Sim --> F[Resultado igual a N]
+    E -- Nao --> G{K igual a N?}
+    G -- Sim --> H[Resultado igual a 1]
+    G -- Nao --> I[Preparar N menos 1 e K]
+    I --> J[Calcular combina recursivamente]
+    J --> K[Preparar N menos 1 e K menos 1]
+    K --> L[Calcular combina recursivamente]
+    L --> M[Somar os dois resultados]
+    F --> N[Empilhar resultado e retornar]
+    H --> N
     M --> N
-    N --> O[Retornar da subrotina]
-    O --> P[Programa principal retira resultado em r16]
-    P --> Q([Fim])
+    N --> O[Principal recupera o resultado]
+    O --> P([Fim])

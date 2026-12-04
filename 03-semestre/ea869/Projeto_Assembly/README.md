@@ -1,6 +1,14 @@
-# Tarefa - Combinações com subrotina recursiva
+# Tarefa 10 - Combinações com subrotina recursiva
 
-Programa em Assembly AVR que calcula combinações `C(N,K)` usando uma subrotina recursiva. O programa passa `N` e `K` pela pilha, aplica os casos-base e devolve o resultado pela pilha. O código-fonte está no arquivo `Projeto10.asm`, com extensão `.asm`.
+**Disciplina:** Introdução a Sistemas de Computação Digital (EA869)  
+**Aluno:** Caio Tatsuo Miyamura - RA 278401  
+**Microcontrolador:** ATmega328P
+
+## Sobre o projeto
+
+Programa em Assembly AVR que calcula combinações `C(N,K)` usando uma subrotina recursiva. O programa passa `N` e `K` pela pilha, aplica os casos-base e devolve o resultado pela pilha.
+
+O código-fonte está no arquivo [`Projeto10.asm`](Projeto10.asm), com extensão `.asm` para o GitHub identificar e classificar a linguagem Assembly. Não coloque o código apenas em um bloco do README: mantenha o arquivo `.asm` no repositório.
 
 ## Como abrir e executar no AVR-SIM
 
@@ -23,30 +31,29 @@ f(N,K) = f(N-1,K) + f(N-1,K-1)    se 1 < K < N
 
 ## Fluxograma
 
-O arquivo `fluxograma.mmd` contém a versão Mermaid do fluxo. O diagrama também está incorporado abaixo e pode ser exibido pelo GitHub:
+O arquivo [`fluxograma.mmd`](fluxograma.mmd) contém o código-fonte Mermaid. Para o GitHub exibir o diagrama, o código também precisa ficar em um bloco `mermaid` no README, como abaixo:
 
-
+```mermaid
 flowchart TD
-    A([Início]) --> B["Inicializar SP em 0x08FF"]
-    B --> C["Carregar N e K"]
-    C --> D["Empilhar N e K"]
-    D --> E["Chamar combina"]
-    E --> F["Recuperar parâmetros da pilha"]
-    F --> G{"K = 1?"}
-    G -- Sim --> H["Resultado = N"]
-    G -- Não --> I{"K = N?"}
-    I -- Sim --> J["Resultado = 1"]
-    I -- Não --> K["Calcular f(N-1,K)"]
-    K --> L["Calcular f(N-1,K-1)"]
-    L --> M["Somar os resultados"]
-    H --> N["Devolver resultado pela pilha"]
-    J --> N
+    A([Inicio]) --> B[Inicializar pilha]
+    B --> C[Empilhar N e K]
+    C --> D[Chamar combina]
+    D --> E{K igual a 1?}
+    E -- Sim --> F[Resultado igual a N]
+    E -- Nao --> G{K igual a N?}
+    G -- Sim --> H[Resultado igual a 1]
+    G -- Nao --> I[Preparar N menos 1 e K]
+    I --> J[Calcular combina recursivamente]
+    J --> K[Preparar N menos 1 e K menos 1]
+    K --> L[Calcular combina recursivamente]
+    L --> M[Somar os dois resultados]
+    F --> N[Empilhar resultado e retornar]
+    H --> N
     M --> N
-    N --> O["Retornar da subrotina"]
-    O --> P["Programa principal retira resultado em r16"]
-    P --> Q([Fim])
-
+    N --> O[Principal recupera o resultado]
+    O --> P([Fim])
+```
 
 ## Relatório
 
-O relatório da atividade está salvo como `Relatorio_Tarefa10.pdf` na pasta principal deste projeto. Ele documenta os testes executados no AVR-SIM e inclui as capturas de registradores e da SRAM.
+O relatório da atividade será acrescentado posteriormente como `Relatorio_Tarefa10.pdf` na pasta principal deste projeto. Ele documentará os testes executados no AVR-SIM e incluirá as capturas de registradores e da SRAM.
