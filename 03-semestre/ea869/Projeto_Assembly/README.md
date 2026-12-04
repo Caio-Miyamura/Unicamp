@@ -45,7 +45,3 @@ flowchart TD
     N --> O[Principal recupera o resultado]
     O --> P([Fim])
 ```
-
-## Relatório
-
-O relatório da atividade está salvo como `Relatorio_Tarefa10.pdf` na pasta principal deste projeto. Ele documenta os testes executados no AVR-SIM e inclui as capturas de registradores e da SRAM.
