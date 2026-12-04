@@ -16,4 +16,4 @@ Programação em assembly, ciclo de instrução, pipeline e interrupções.
 
 ## Projetos de aplicação
 
-A pasta `projeto final` apresenta projeto desenvolvido ao final da disciplina e reúne os arquivos da implementação e o relatório que descreve seu funcionamento.
+A pasta `projeto final` apresenta projeto desenvolvido ao final da disciplina e reúne os arquivos da implementação e o relatório que descreve seu funcionamento. Os documentos foram revisados e corrigidos com base nas observações do professor antes de serem publicados.
