@@ -1,14 +1,6 @@
-# Tarefa 10 - Combinações com subrotina recursiva
+# Tarefa - Combinações com subrotina recursiva
 
-**Disciplina:** Introdução a Sistemas de Computação Digital (EA869)  
-**Aluno:** Caio Tatsuo Miyamura - RA 278401  
-**Microcontrolador:** ATmega328P
-
-## Sobre o projeto
-
-Programa em Assembly AVR que calcula combinações `C(N,K)` usando uma subrotina recursiva. O programa passa `N` e `K` pela pilha, aplica os casos-base e devolve o resultado pela pilha.
-
-O código-fonte está no arquivo [`Projeto10.asm`](Projeto10.asm), com extensão `.asm` para o GitHub identificar e classificar a linguagem Assembly. Não coloque o código apenas em um bloco do README: mantenha o arquivo `.asm` no repositório.
+Programa em Assembly AVR que calcula combinações `C(N,K)` usando uma subrotina recursiva. O programa passa `N` e `K` pela pilha, aplica os casos-base e devolve o resultado pela pilha. O código-fonte está no arquivo `Projeto10.asm`, com extensão `.asm`.
 
 ## Como abrir e executar no AVR-SIM
 
@@ -31,7 +23,7 @@ f(N,K) = f(N-1,K) + f(N-1,K-1)    se 1 < K < N
 
 ## Fluxograma
 
-O arquivo [`fluxograma.mmd`](fluxograma.mmd) contém a versão Mermaid do fluxo. O diagrama também está incorporado abaixo e pode ser exibido pelo GitHub:
+O arquivo `fluxograma.mmd` contém a versão Mermaid do fluxo. O diagrama também está incorporado abaixo e pode ser exibido pelo GitHub:
 
 ```mermaid
 flowchart TD
@@ -57,4 +49,4 @@ flowchart TD
 
 ## Relatório
 
-O relatório da atividade será acrescentado posteriormente como `Relatorio_Tarefa10.pdf` na pasta principal deste projeto. Ele documentará os testes executados no AVR-SIM e incluirá as capturas de registradores e da SRAM.
+O relatório da atividade está salvo como `Relatorio_Tarefa10.pdf` na pasta principal deste projeto. Ele documenta os testes executados no AVR-SIM e inclui as capturas de registradores e da SRAM.
